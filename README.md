@@ -1,5 +1,5 @@
 <h1 align="center">Cauã Alves</h1>
-<p align="center">Estudante de Ciência da Computação · Back-end com Java e Spring Boot</p>
+<p align="center">Estudante de Ciência da Computação </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/cauaalv/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
